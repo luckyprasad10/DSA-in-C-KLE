@@ -1,0 +1,16 @@
+******************** INDEX OF C PROGRAMS ********************
+
+1. program1.c: Program to add two integer number (Hard coded).
+2. program2.c: Program to add two integer number (Take input from user).
+3. program3.c: Program to add two float number (Hard coded).
+4. program4.c: Program to add two float number (Take input from user).
+5. program5.c: Program to find sum of array (Hard coded).
+6. program6.c: Program to find sum of array (Take input from user).
+7. program7.c: Program to add two array (Hard coded).
+8. program8.c: Program to add two array (Take input from user).
+9. program9.c: Program to add two number using function pass by value.
+10. program10.c: Program to add two number using function pass by reference with return value.
+11. program11.c: Program to add two number using function pass by reference without return value.
+12. program12.c: Program to add two number from file (Hard coded).
+13. program13.c: Program to add two number from file (Take input from user).
+14. program14.c: Program to add two number using source file and result file.
